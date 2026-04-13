@@ -1,0 +1,6 @@
+.DS_Store
+MusicApp/bin/
+MusicApp.jar
+javazic_data.dat
+*.class
+*.jar
